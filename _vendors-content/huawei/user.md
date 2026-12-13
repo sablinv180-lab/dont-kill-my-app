@@ -1,8 +1,8 @@
----
+---adb shell /data/app/~~ssAZ78RpV1X1vVp9121Rzw==/moe.shizuku.privileged.api-NvSQnIjfm9JDeEeLIekGrQ==/lib/arm64/libshizuku.so
 manufacturer:
     - huawei
 
----
+https://www.honor.com/global/tech/connect/
 
 
 ### Smart Tune-up
